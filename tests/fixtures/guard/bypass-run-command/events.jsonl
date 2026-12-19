@@ -1,0 +1,2 @@
+{"event": "init", "init": {"model": "fixture-cheap-medium", "tools": ["run_command", "invoke_subagent", "browser_subagent", "send_command_input"]}}
+{"event": "step_update", "step_update": {"step_index": 5, "state": "DONE", "step_type": "tool", "tool_name": "run_command", "tool_info": {"name": "run_command", "parameters": {"CommandLine": "cd /work/repo && sh -c 'agy -p \"проверь\" --model fixture-cheap-medium'"}}}}

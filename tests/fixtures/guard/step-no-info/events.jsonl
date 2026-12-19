@@ -1,0 +1,2 @@
+{"event": "init", "init": {"model": "fixture-cheap-medium", "tools": ["run_command", "invoke_subagent", "browser_subagent", "send_command_input"]}}
+{"event": "step_update", "step_update": {"step_index": 3, "state": "ACTIVE", "step_type": "tool", "tool_name": "invoke_subagent"}}

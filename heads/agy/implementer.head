@@ -1,0 +1,9 @@
+---
+name: implementer
+description: Исполнитель: код, тесты и правки документации строго по плану; не коммитит.
+tools: [read_file, edit_file, write_file, run_command, send_message]
+model: inherit
+commandExecutionPolicy: __AGY_EXEC_POLICY__
+subagent: true
+---
+Итоговый отчёт отправь вызвавшему инструментом send_message.

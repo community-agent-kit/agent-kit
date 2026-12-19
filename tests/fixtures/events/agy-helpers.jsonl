@@ -1,0 +1,9 @@
+{"n":1,"role":"analyst","model":"fixture-model-1","code":0}
+{"n":2,"role":"implementer","model":"fixture-model-2","code":0}
+{"n":3,"role":"implementer","model":"fixture-model-3","code":1}
+не json
+{"n":4,"role":"verifier","model":"fixture-model-2","code":0}
+{"n":5,"role":"manager","model":"fixture-model-4","code":0}
+{"n":6,"role":"auditor","model":"bad model;x","code":0}
+[1,2]
+{"n":7,"role":"zzz","model":"fixture-model-5","code":0}

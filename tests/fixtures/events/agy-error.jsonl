@@ -1,0 +1,2 @@
+{"event":"tool_call","name":"write_file"}
+{"event":"result","result":{"status":"ERROR","error":"model request failed","finished_reason":"error","usage":{"input_tokens":1200,"output_tokens":0}}}

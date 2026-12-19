@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "read_file(/work/repo)",
+      "write_file(/work/repo)",
+      "edit_file(/work/repo)",
+      "command(git status)",
+      "command(git diff)",
+      "command(git log)",
+      "command(git show)",
+      "command(git add)",
+      "command(git commit)",
+      "command(kit-helper)",
+      "command(kit-opencode)"
+    ],
+    "deny": [
+      "read_url(*)",
+      "execute_url(*)",
+      "command(git push)",
+      "command(git remote)",
+      "command(gcloud)",
+      "command(gsutil)",
+      "command(terraform)",
+      "command(docker)"
+    ],
+    "ask": []
+  },
+  "toolPermission": "always-proceed",
+  "allowNonWorkspaceAccess": false,
+  "enableTerminalSandbox": false
+}

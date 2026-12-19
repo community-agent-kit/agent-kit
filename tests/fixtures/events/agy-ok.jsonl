@@ -1,0 +1,2 @@
+{"event":"tool_call","name":"write_file"}
+{"event":"result","result":{"status":"SUCCESS","error":"","finished_reason":"stop","model":"fixture-model-1","usage":{"input_tokens":1200,"output_tokens":340,"cache_tokens":100,"reasoning_tokens":30}}}

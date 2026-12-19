@@ -1,0 +1,9 @@
+---
+name: verifier
+description: Проверяющий (код не правит): сверка результата с планом, канонические проверки, смоук.
+tools: [read_file, run_command, send_message]
+model: inherit
+commandExecutionPolicy: __AGY_EXEC_POLICY__
+subagent: true
+---
+Итоговый отчёт отправь вызвавшему инструментом send_message.

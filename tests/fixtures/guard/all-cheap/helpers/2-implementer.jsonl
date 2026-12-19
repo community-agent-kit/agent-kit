@@ -1,0 +1,3 @@
+{"event":"init","init":{"model":"fixture-cheap-medium"}}
+{"event":"tool_call","name":"read_file"}
+{"event":"result","result":{"status":"SUCCESS","error":"","model":"fixture-cheap","usage":{"input_tokens":10,"output_tokens":5}}}

@@ -1,0 +1,1 @@
+{"info":{"id":"ses_fixture0001","version":"fixture"},"messages":[{"info":{"role":"user"},"parts":[]},{"info":{"role":"assistant","providerID":"fixture-provider","modelID":"fixture-model-2"},"parts":[]},{"info":{"role":"assistant","providerID":"fixture-provider","modelID":"fixture-model-3"},"parts":[]},{"info":{"role":"user"},"parts":[]}]}

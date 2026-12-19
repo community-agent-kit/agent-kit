@@ -1,0 +1,13 @@
+# Список kit-egress (одинаковый для agy и opencode; файлы agy.txt и opencode.txt держать одинаковыми).
+# Формат: точное имя или маска «*.домен» (любые поддомены домена, но не сам домен). Всё, что вне списка, блокируется:
+# IP-адреса, порты кроме 443, внутренние имена и любые домены вне масок.
+# Google: вход Antigravity, модели Gemini (cloudcode-pa, generativelanguage), OAuth.
+*.google.com
+*.googleapis.com
+# Anthropic: модели Anthropic, которые Antigravity может предложить в своём списке.
+*.anthropic.com
+# OpenCode: инференс OpenCode Zen, в том числе бесплатная Big Pickle (opencode.ai/inference, opencode.ai/zen).
+opencode.ai
+# Big Pickle (заглушка, сужена по справке): реестр моделей opencode. Нужен ли npm при
+# первом запуске, не подтверждено — уточнить живым прогоном; *.opencode.ai (api, app, dev) намеренно не открыт.
+models.opencode.ai

@@ -1,0 +1,4 @@
+PID                 COMMAND
+101                 /bin/bash /usr/local/bin/kit-entry
+102                 agy -p задача --agent manager --model fixture-cheap-medium --settings /kit/system/agy/settings.json
+140                 /bin/bash -c agy -p "проверь всё" --output-format stream-json

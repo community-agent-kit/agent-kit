@@ -1,0 +1,2 @@
+{"event":"init","init":{"model":"fixture-costly"}}
+{"event":"tool_call","name":"edit_file"}

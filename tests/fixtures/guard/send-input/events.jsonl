@@ -1,0 +1,2 @@
+{"event": "init", "init": {"model": "fixture-cheap-medium", "tools": ["run_command", "invoke_subagent", "browser_subagent", "send_command_input"]}}
+{"event": "step_update", "step_update": {"step_type": "tool", "tool_name": "send_command_input", "tool_info": {"name": "send_command_input", "parameters": {"CommandId": "1", "Input": "agy -p hello\n"}}}}

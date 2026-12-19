@@ -1,0 +1,17 @@
+---
+description: Исполнитель: код, тесты и правки документации строго по плану; не коммитит.
+mode: all
+permissions:
+  - action: webfetch
+    resource: "*"
+    effect: deny
+  - action: websearch
+    resource: "*"
+    effect: deny
+  - action: question
+    resource: "*"
+    effect: deny
+  - action: subagent
+    resource: "*"
+    effect: deny
+---

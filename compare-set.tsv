@@ -1,0 +1,5 @@
+class	agent	model	status	max_minutes	max_quota_pct
+agy-default	agy	@AGY_MODEL	confirmed	30	5
+agy-gpt	agy	-	absent	30	10
+agy-anthropic	agy	@COMPARE_AGY_ANTHROPIC	confirmed	30	10
+opencode-free	opencode	@OPENCODE_MODEL	confirmed	30	-

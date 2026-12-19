@@ -1,0 +1,3 @@
+{"event":"init","init":{"model":"Fixture Cheap (Medium)"}}
+{"event":"tool_call","name":"run_command"}
+{"event":"tool_call","name":"write_file"}

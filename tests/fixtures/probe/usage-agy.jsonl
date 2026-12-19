@@ -1,0 +1,2 @@
+{"event":"usage","usage":{"windows":[{"window":"5h","remaining_fraction":0.8,"reset":"x"},{"name":"weekly","remaining_fraction":0.55}],"models":{"fixture-model-2":{"remaining_fraction":0.3},"fixture-model-3":{"remaining_fraction":1.5}}}}
+{"event":"result","result":{"status":"SUCCESS","remaining_fraction":"0.4"}}

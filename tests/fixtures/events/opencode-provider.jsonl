@@ -1,0 +1,2 @@
+{"type":"step_start","part":{"type":"step-start"}}
+{"type":"step_finish","part":{"type":"step-finish","reason":"stop","modelID":"fixture-model-1","cost":0.003,"tokens":{"input":400,"output":60,"reasoning":5,"cache":{"read":300,"write":0}}}}

@@ -1,0 +1,2 @@
+{"event":"tool_call","name":"read_file"}
+{"event":"result","result":{"status":"SUCCESS","error":"","model":"fixture-costly","usage":{"input_tokens":10,"output_tokens":5}}}

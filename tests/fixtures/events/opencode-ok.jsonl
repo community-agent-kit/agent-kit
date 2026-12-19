@@ -1,0 +1,5 @@
+{"type":"step_start","part":{"type":"step-start"}}
+{"type":"tool_use","part":{"type":"tool","tool":"edit","state":{"status":"completed"}}}
+{"type":"step_finish","part":{"type":"step-finish","reason":"tool-calls","cost":0.002,"tokens":{"input":500,"output":60,"reasoning":10,"cache":{"read":200,"write":30}}}}
+{"type":"text","part":{"type":"text","text":"Готово."}}
+{"type":"step_finish","part":{"type":"step-finish","reason":"stop","cost":0.003,"tokens":{"input":400,"output":60,"reasoning":5,"cache":{"read":300,"write":0}}}}

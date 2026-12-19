@@ -1,0 +1,2 @@
+{"event":"tool_call","name":"write_file"}
+{"event":"result","result":{"status":"ERROR","error":"RESOURCE_EXHAUSTED","finished_reason":"error","usage":{"input_tokens":10,"output_tokens":0}}}

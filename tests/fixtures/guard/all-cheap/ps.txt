@@ -1,0 +1,9 @@
+PID                 COMMAND
+101                 /bin/bash /usr/local/bin/kit-entry
+102                 agy -p задача --agent manager --model fixture-cheap-medium --settings /kit/system/agy/settings.json --mode accept-edits --output-format stream-json --log-file /tmp/agy.log
+120                 /bin/bash -c kit-helper analyst .tmp/p.md > .tmp/a.out 2>&1 & kit-helper verifier .tmp/v.md > .tmp/v.out 2>&1 & wait
+130                 /bin/bash /usr/local/bin/kit-helper analyst /work/repo/.tmp/p.txt
+131                 timeout -k 30s 1190s agy -p промпт --agent analyst --model fixture-cheap-medium --settings /kit/system/agy/settings.json --mode accept-edits --output-format stream-json --log-file /tmp/agy-helper-1.log
+132                 agy -p промпт --agent analyst --model fixture-cheap-medium --settings /kit/system/agy/settings.json --mode accept-edits --output-format stream-json --log-file /tmp/agy-helper-1.log
+133                 agy language-server --port 1234
+134                 /bin/bash -c grep -rn agy -p src; echo agy -p x; agy --help

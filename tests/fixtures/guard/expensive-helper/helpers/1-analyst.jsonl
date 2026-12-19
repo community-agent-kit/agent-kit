@@ -1,0 +1,2 @@
+{"event":"init","init":{"model":"fixture-cheap-medium"}}
+{"event":"result","result":{"status":"SUCCESS","error":"","model":"fixture-cheap-medium","usage":{"input_tokens":10,"output_tokens":5}}}

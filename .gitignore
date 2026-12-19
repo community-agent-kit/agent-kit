@@ -1,0 +1,12 @@
+state/
+.tmp/
+.DS_Store
+__pycache__/
+*.pyc
+
+# входы, ключи и служебные папки (DM 13428, А)
+.kit-state/
+.env
+.n4/
+.n6/
+.tmp-*/

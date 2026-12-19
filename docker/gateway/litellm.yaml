@@ -1,0 +1,26 @@
+# Guardrails-концепт (пока не подключён): конфиг шлюза LLM (LiteLLM). Включается флагом KIT_GATEWAY=on в kit.env;
+# по умолчанию выключен, и `./run.sh gateway` только показывает, как шлюз будет поднят.
+# Ключи провайдеров здесь не хранятся: LiteLLM читает их из окружения контейнера (os.environ/...).
+model_list:
+  - model_name: gemini
+    litellm_params:
+      model: gemini/gemini-flash-latest
+      api_key: os.environ/GOOGLE_API_KEY
+
+litellm_settings:
+  # не отправлять запросы и ответы в сторонние сервисы журналирования
+  turn_off_message_logging: true
+  # отказ, если запрос не укладывается в окно контекста, вместо молчаливой обрезки
+  enable_pre_call_checks: true
+
+general_settings:
+  # бюджет и предел запросов на ключ — основа guardrails «не больше N долларов / M запросов в минуту»
+  max_budget: 5
+  budget_duration: 1d
+
+guardrails:
+  # концепт: фильтр запросов до модели (секреты и персональные данные не уходят наружу)
+  - guardrail_name: no-secrets
+    litellm_params:
+      guardrail: presidio
+      mode: pre_call
